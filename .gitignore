@@ -1,0 +1,26 @@
+# builds
+build/
+.gradle/
+.cxx/
+*.apk
+*.aab
+
+# this computer only
+local.properties
+tools/local.sh
+.idea/
+*.iml
+.claude/
+
+# signing keys
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+
+# sample packs are not part of the repository, see tools/fetch_sounds.py and tools/fetch_hardcore.py
+app/src/main/assets/Samples/
+
+# screenshots
+*.webp

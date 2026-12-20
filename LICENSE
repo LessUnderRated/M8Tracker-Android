@@ -1,0 +1,38 @@
+MIT License
+
+Copyright (c) 2026 AX8 Tracker contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-----------
+
+Third party parts, which keep their own licenses:
+
+- Braids, Plaits and stmlib (app/src/main/cpp/third_party): MIT License,
+  Copyright (c) 2012-2016 Emilie Gillet. Full text at the top of each file.
+- Pixel fonts: converted from m8c (Jonne Kokkonen, MIT), original design by
+  Trash80.
+- Inter (app/src/main/cpp/core/read_font.h): Copyright 2016 The Inter Project
+  Authors, SIL Open Font License 1.1. Full text in
+  app/src/main/cpp/third_party/inter/LICENSE.txt
+- stb_truetype (app/src/main/cpp/third_party/stb): Sean Barrett, public domain
+  or MIT. Full text at the end of the file.
+- Sample packs are not included. tools/fetch_sounds.py and
+  tools/fetch_hardcore.py build them from CC0 1.0 and MIT licensed sources and
+  write a CREDITS.txt with every source next to them.

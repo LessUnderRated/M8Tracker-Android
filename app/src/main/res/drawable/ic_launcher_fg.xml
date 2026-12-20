@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A music note inside the tracker's cursor brackets. Also used as the notification icon, so it stays one colour. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4.5" android:strokeLineJoin="miter" android:pathData="M40,33H31V75H40M68,33H77V75H68" />
+    <path android:fillColor="#FFFFFF" android:pathData="M52.5,37H57C57,44.5 66,46 66,55C66,58.5 65,61 63,63.5C63.5,56.5 60,53.5 57,52V65.5C57,69.5 53,72.5 48.5,72.5C44.8,72.5 42.5,70.4 42.5,67.5C42.5,63.5 46.5,60.5 50.5,60.5C51.2,60.5 51.9,60.6 52.5,60.8Z" />
+</vector>

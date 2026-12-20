@@ -1,0 +1,15 @@
+# Desktop test harness: renders audio to wav and UI screens to ppm without a phone.
+cmake_minimum_required(VERSION 3.20)
+project(m8host CXX)
+set(CMAKE_MSVC_RUNTIME_LIBRARY MultiThreaded)
+set(CMAKE_CXX_STANDARD 17)
+set(C ${CMAKE_CURRENT_SOURCE_DIR}/../app/src/main/cpp)
+file(GLOB CORE CONFIGURE_DEPENDS ${C}/core/*.cpp)
+set(TP ${C}/third_party/braids/analog_oscillator.cc ${C}/third_party/braids/digital_oscillator.cc ${C}/third_party/braids/macro_oscillator.cc
+  ${C}/third_party/braids/resources.cc ${C}/third_party/stmlib/utils/random.cc ${C}/third_party/plaits/plaits_waves.cpp)
+add_executable(m8host main.cpp uitest.cpp ${CORE} ${TP})
+target_include_directories(m8host PRIVATE ${C}/core ${C}/third_party)
+target_compile_definitions(m8host PRIVATE TEST _CRT_SECURE_NO_WARNINGS NOMINMAX _USE_MATH_DEFINES)
+if(MSVC)
+  target_compile_options(m8host PRIVATE /FI${CMAKE_CURRENT_SOURCE_DIR}/msvc_compat.h /MP /utf-8 /O2 /W3 /wd4244 /wd4305 /wd4267 /wd4018 /wd4838 /wd4309 /wd5051)
+endif()
